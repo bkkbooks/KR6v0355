@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0355/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西藏法寶貫珠
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0056.xml
+    old_id: B10n0056
+hash: sha256:fa4012196621a0f98ba3b006723891c2df7bc85940f219669225d0d334c4d1be

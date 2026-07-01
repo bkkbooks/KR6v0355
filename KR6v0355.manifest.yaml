@@ -1,0 +1,419 @@
+canonical_identifier: bkk:krp/KR6v0355/v1
+canonical_location: https://kanripo.org/bkk/KR6v0355/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 西藏法寶貫珠
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0056.xml
+    old_id: B10n0056
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0355_000.yaml, hash: 'sha256:fa4012196621a0f98ba3b006723891c2df7bc85940f219669225d0d334c4d1be'}
+  - {seq: 1, filename: KR6v0355_001.yaml, hash: 'sha256:67a966271c18608a88850cb5334f3efde49e321c06eabda9bd99485d9fb7c888'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0355_001.markers.yaml, hash: 'sha256:eb2b3469e4dc3aedb22b0d6447ef7ff6512c4457c56710bc898837cfc1d7d797'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 8550
+  label: 西藏法寶貫珠（古德寶訓　學佛勝法）
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-1
+    span:
+    - body
+    - 30
+    - 30
+  label: 編者導言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-2
+    span:
+    - body
+    - 34
+    - 34
+  label: （一）書之纂集者與其同門法侶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-3
+    span:
+    - body
+    - 394
+    - 394
+  label: （二）書中密義之傳承
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-4
+    span:
+    - body
+    - 807
+    - 807
+  label: （三）書之稿本
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-5
+    span:
+    - body
+    - 1080
+    - 1080
+  label: （四）本書與「雅言集」之比較
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-6
+    span:
+    - body
+    - 2574
+    - 2574
+  label: 歸敬頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-7
+    span:
+    - body
+    - 2585
+    - 2585
+  label: 開卷偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-8
+    span:
+    - body
+    - 2708
+    - 2708
+  label: 修持訓語二十八門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-9
+    span:
+    - body
+    - 2716
+    - 2716
+  label: （一）悔恨十因
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-10
+    span:
+    - body
+    - 2973
+    - 2973
+  label: （二）十事必須
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-11
+    span:
+    - body
+    - 3170
+    - 3170
+  label: （三）十事應為
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-12
+    span:
+    - body
+    - 3327
+    - 3327
+  label: （四）十事避離
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-13
+    span:
+    - body
+    - 3444
+    - 3444
+  label: （五）十事勿避
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-14
+    span:
+    - body
+    - 3629
+    - 3629
+  label: （六）十事應知
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-15
+    span:
+    - body
+    - 3766
+    - 3766
+  label: （七）十事應習
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-16
+    span:
+    - body
+    - 4057
+    - 4057
+  label: （八）十事精勤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-17
+    span:
+    - body
+    - 4222
+    - 4222
+  label: （九）十事奮發
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-18
+    span:
+    - body
+    - 4403
+    - 4403
+  label: （十）十事違失
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-19
+    span:
+    - body
+    - 4568
+    - 4568
+  label: （十一）相似十悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-20
+    span:
+    - body
+    - 4678
+    - 4678
+  label: （十二）十事無悞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-21
+    span:
+    - body
+    - 4788
+    - 4788
+  label: （十三）十三悲果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-22
+    span:
+    - body
+    - 5002
+    - 5002
+  label: （十四）十五玷缺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-23
+    span:
+    - body
+    - 5264
+    - 5264
+  label: （十五）十二事不可少
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-24
+    span:
+    - body
+    - 5496
+    - 5496
+  label: （十六）君子十徵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-25
+    span:
+    - body
+    - 5622
+    - 5622
+  label: （十七）十事無益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-26
+    span:
+    - body
+    - 5876
+    - 5876
+  label: （十八）十事苦惱自招
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-27
+    span:
+    - body
+    - 6060
+    - 6060
+  label: （十九）十事自益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-28
+    span:
+    - body
+    - 6225
+    - 6225
+  label: （二十）十事最勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-29
+    span:
+    - body
+    - 6435
+    - 6435
+  label: （二十一）十事迷誤堪悲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-30
+    span:
+    - body
+    - 6684
+    - 6684
+  label: （二十二）十事需要
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-31
+    span:
+    - body
+    - 6904
+    - 6904
+  label: （二十三）十事無須
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-32
+    span:
+    - body
+    - 7240
+    - 7240
+  label: （二十四）十事更勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-33
+    span:
+    - body
+    - 7441
+    - 7441
+  label: （二十五）十事無別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-34
+    span:
+    - body
+    - 7608
+    - 7608
+  label: （二十六）聖法十德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-35
+    span:
+    - body
+    - 7935
+    - 7935
+  label: （二十七）十事喻說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-36
+    span:
+    - body
+    - 8114
+    - 8114
+  label: （二十八）妙悟十樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-37
+    span:
+    - body
+    - 8329
+    - 8329
+  label: 結述
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0355_B_001-mulu-38
+    span:
+    - body
+    - 8431
+    - 8431
+  label: 書後迴向
+  type: mulu
+  level: 1
+hash: sha256:9a9b073974bc2ef938622a14756619924d42dc0f86c03aec7e52c9f211ce6f36
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
